@@ -1,0 +1,13 @@
+# Pastas geradas pelo PyInstaller
+/build/
+/dist/
+
+# Arquivo de configuração do PyInstaller
+*.spec
+
+# Executáveis
+*.exe
+
+# Cache do Python
+__pycache__/
+*.pyc

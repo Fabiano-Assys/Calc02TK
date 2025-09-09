@@ -1,0 +1,2 @@
+# Projeto Calc02TK
+# Nenhuma dependência externa necessária
